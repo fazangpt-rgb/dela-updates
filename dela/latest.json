@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "packageName": "app.lichny.pomoshchnik.dela",
-  "versionCode": 36,
-  "size": 11329676,
-  "sha256": "514f04e1ce1e09ce74331456e6bd947e1fa017b65e71093fbab19b300677b1eb",
-  "apk": "https://raw.githubusercontent.com/fazangpt-rgb/dela-updates/main/dela/Dela-0.3.6.apk"
+  "versionCode": 39,
+  "size": 11944143,
+  "sha256": "a22ab7342119e94e05f498c7bf2f52cbaf301831f71e1f934fd810cad5fc46bf",
+  "apk": "https://raw.githubusercontent.com/fazangpt-rgb/dela-updates/main/dela/Dela-0.3.9.apk"
 }
